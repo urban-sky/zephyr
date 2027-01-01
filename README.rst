@@ -1,3 +1,11 @@
+> [!IMPORTANT]
+> **This repository has moved to Urban Sky's self-hosted Forgejo:** https://git.urbansky.com/urban-sky/zephyr
+>
+> This GitHub repository is archived (read-only) and no longer accepts changes. Update your local remote:
+> ```bash
+> git remote set-url origin https://git.urbansky.com/urban-sky/zephyr.git
+> ```
+
 .. raw:: html
 
    <a href="https://www.zephyrproject.org">
